@@ -1,7 +1,7 @@
 [project]
 name = "bigram"
-version = "0.1.0"
-description = "Add your description here"
+version = "1.0"
+description = "A small utility/library for extracting and analyzing bigrams (pairs of consecutive tokens) from text"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []
